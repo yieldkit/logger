@@ -3,7 +3,7 @@ catalogMode: prefer
 catalog:
   '@effect/tsgo': 0.73.7
   '@types/node': 26.6.11
-  '@yieldkit/oxlint-config': 0.5.0
+  '@yieldkit/oxlint-config': 0.6.0
   effect: 4.1.7
   typescript: ^7.0.2
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
@@ -20,7 +20,7 @@ peerDependencyRules:
 allowBuilds:
   esbuild: true
 minimumReleaseAgeExclude:
-  - '@yieldkit/oxlint-config@0.5.0'
+  - '@yieldkit/oxlint-config@0.6.0'
   - 'effect@4.1.7'
   - '@effect/tsgo@0.73.7'
   - '@types/node@26.6.11'
