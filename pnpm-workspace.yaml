@@ -21,14 +21,3 @@ allowBuilds:
   esbuild: true
 minimumReleaseAgeExclude:
   - '@yieldkit/oxlint-config@0.6.1'
-  - 'effect@4.1.7'
-  - '@effect/tsgo@0.74.1'
-  - '@types/node@26.6.11'
-  - 'vitest@5.1.2'
-  - '@effect/tsgo-darwin-arm64@0.74.1'
-  - '@effect/tsgo-darwin-x64@0.74.1'
-  - '@effect/tsgo-linux-arm64@0.74.1'
-  - '@effect/tsgo-linux-arm@0.74.1'
-  - '@effect/tsgo-linux-x64@0.74.1'
-  - '@effect/tsgo-win32-arm64@0.74.1'
-  - '@effect/tsgo-win32-x64@0.74.1'
