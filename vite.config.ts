@@ -28,9 +28,8 @@ export default defineConfig({
     ignorePatterns: [...oxlintConfig.ignorePatterns, ...ignoredPatterns],
     rules: {
       ...oxlintConfig.rules,
-      // The OTLP exporters and their `HttpClient` live in Effect's unstable modules; this package
-      // builds on them by design, so its `effect` peer range (`~4.1.7`) only admits patch releases
-      // of the minor version it is tested against.
+      // The OTLP exporters use Effect's `effect/observability` and `effect/http` modules.
+      // The `effect` peer range admits patch releases of the tested minor version.
       'effecttsgo/unstable-api-usage': 'off',
     },
     overrides: [

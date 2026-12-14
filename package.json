@@ -1,6 +1,6 @@
 {
   "name": "@yieldkit/logger",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Structured Effect logging with secret redaction, error summaries and OTLP export of traces, metrics and logs.",
   "keywords": [
     "effect",
@@ -64,12 +64,12 @@
     "vite-plus": "catalog:"
   },
   "peerDependencies": {
-    "effect": "~4.1.7"
+    "effect": "~4.2.1"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.25.1",
+      "version": "12.29.0",
       "onFail": "download"
     }
   },
